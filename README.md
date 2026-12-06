@@ -9,10 +9,11 @@
 
 ## Project Links
 - **Live Chatbot Prototype:** https://vdk-viber-runtime-prod.bot.botpress.host/edge/?botId=6a610be4-b4fa-470a-b548-4cfc61ff2524
-- **Project Demo Video:** [Paste your Google Drive / YouTube link here once recorded]
+- **Project Demo Video:** https://drive.google.com/file/d/1GJ9FgUMorN35FhmvNaJAni6YkEiIFDuk/view?usp=drive_link 
 
 ## Repository Contents
 - `aicw oct month project.docx` – Initial October project proposal & problem framing
 - `COHORT 2 NOV PROJECT SYNOPSIS PDF.docx` – Complete project synopsis
-- `MANOSWASTH_Knowledge_Base.docx` – Curated non-clinical self-help framework, FAQs & crisis protocol
-- *(Add your final Project Report, PPT, and Screenshots folder here before final submission)*
+- `MANOSWASTH_Knowledge_Base` – Curated non-clinical self-help framework, FAQs & crisis protocol
+- `MANOSWASTH Project Report.docx` – Final AICW project report
+- 
