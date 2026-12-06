@@ -16,4 +16,5 @@
 - `COHORT 2 NOV PROJECT SYNOPSIS PDF.docx` – Complete project synopsis
 - `MANOSWASTH_Knowledge_Base` – Curated non-clinical self-help framework, FAQs & crisis protocol
 - `MANOSWASTH Project Report.docx` – Final AICW project report
-- 
+- `Cohort-2-AICW-Project powerpoint presentation.pptx` – Project presentation deck
+- `Screenshots/` – Implementation snapshots (Botpress setup, guided self-help chats, and Tele-MANAS safety routing)
